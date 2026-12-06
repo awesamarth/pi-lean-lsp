@@ -1,0 +1,13 @@
+{
+  "name": "pi-lean-lsp",
+  "version": "0.1.0",
+  "description": "LSP diagnostics after every edit for Pi, including errors the edit caused in other files. No extra tools, zero dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Samarth Saxena",
+  "repository": { "type": "git", "url": "git+https://github.com/awesamarth/pi-lean-lsp.git" },
+  "keywords": ["pi-package", "pi", "pi-extension", "extension", "lsp", "diagnostics", "typescript"],
+  "pi": { "extensions": ["./src/index.ts"] },
+  "peerDependencies": { "@earendil-works/pi-coding-agent": "*" },
+  "files": ["src", "README.md", "LICENSE"]
+}
